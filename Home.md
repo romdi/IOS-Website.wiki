@@ -5,3 +5,5 @@
 # Site inspiration
 * http://www.kicker.de
 * http://www.mlssoccer.com
+* http://www.whoscored.com
+* http://flashscores.com
