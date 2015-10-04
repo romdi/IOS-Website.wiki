@@ -6,4 +6,4 @@
 * http://www.kicker.de
 * http://www.mlssoccer.com
 * http://www.whoscored.com
-* http://flashscores.com
+* http://www.flashscores.com
